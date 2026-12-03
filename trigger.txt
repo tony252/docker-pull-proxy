@@ -1,1 +1,2 @@
-metacubex/mihomo:latest registry.cn-hangzhou.aliyuncs.com/aliyun252/mihomo:metacubex
+ghcr.io/metacubex/metacubexd:latest registry.cn-hangzhou.aliyuncs.com/aliyun252/metacubexd:metacubex
+ghcr.io/zephyruso/zashboard:latest registry.cn-hangzhou.aliyuncs.com/aliyun252/zashboard:zephyruso
