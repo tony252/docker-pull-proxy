@@ -1,1 +1,1 @@
-dockurr/macos registry.cn-hangzhou.aliyuncs.com/aliyun252/macos:dockurr
+metacubex/mihomo:latest registry.cn-hangzhou.aliyuncs.com/aliyun252/mihomo:metacubex
